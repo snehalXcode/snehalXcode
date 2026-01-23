@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Practicing DSA, OOPS concepts, and Java/C++ coding problems<br>👯 Open to beginner-friendly tech, academic, and learning-based projects<br>🤝 Need help with advanced OOPS logic, problem-solving, and real-world coding use<br>🌱 Learning Java, C++, data structures, and core computer science fundamentals<br>💬 Ask about OOPS, Java/C++, arrays, inheritance, and exam-oriented coding questions<br>⚡ Focus on strengthening basics and improving understanding through practice problems
+🔭 Practicing DSA, OOPS concepts,Python and Java/C++ coding problems<br>👯 Open to beginner-friendly tech, academic, and learning-based projects<br>🤝 Need help with advanced OOPS logic, problem-solving, and real-world coding use<br>🌱 Learning Java, C++, data structures, and core computer science fundamentals<br>💬 Ask about OOPS, Java/C++, arrays, inheritance, and exam-oriented coding questions<br>⚡ Focus on strengthening basics and improving understanding through practice problems
 
 
 ## 🌐 Socials:
