@@ -1,27 +1,171 @@
-# 💫 About Me:
-🔭 Practicing DSA, OOPS concepts,Python and Java/C++ coding problems<br>👯 Open to beginner-friendly tech, academic, and learning-based projects<br>🤝 Need help with advanced OOPS logic, problem-solving, and real-world coding use<br>🌱 Learning Java, C++, data structures, and core computer science fundamentals<br>💬 Ask about OOPS, Java/C++, arrays, inheritance, and exam-oriented coding questions<br>⚡ Focus on strengthening basics and improving understanding through practice problems
+# 👋 Hi, I'm Snehal Sathawane
 
+### B.Tech CSE (AI & Data Science) | Software Development | AI/ML
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/snehal-sathawane-95b330348/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:snehalsathawane2511@gmail.com) 
+I'm a Computer Science student passionate about building practical technology
+solutions that combine **software development, data, and artificial intelligence**.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=snehalXcode&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=snehalXcode&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=snehalXcode&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+I enjoy solving problems, building web-based applications, exploring AI/ML,
+and contributing to collaborative open-source projects.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=snehalXcode&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=snehalXcode&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Currently, I'm focused on strengthening my skills in **Data Structures &
+Algorithms, Software Development, Machine Learning, Data Analytics, and
+Backend Technologies**.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=snehalXcode&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 What I Work On
+
+- 💻 Data Structures & Algorithms and problem solving
+- 🤖 AI/ML and intelligent systems
+- 🌐 Web applications and REST API integration
+- 📊 Data analysis, visualization, and machine learning
+- 🔐 Security and intelligent monitoring systems
+- 🧩 Open-source collaboration and GitHub workflows
+
+---
+
+## 🛠️ Technical Toolkit
+
+### Languages
+`C` `C++` `Python` `JavaScript` `SQL`
+
+### Data & AI
+`NumPy` `Pandas` `Machine Learning` `Data Cleaning` `EDA`
+`Data Visualization`
+
+### Web Development
+`HTML` `CSS` `Bootstrap` `REST APIs`
+
+### Tools & Platforms
+`Git` `GitHub` `Tableau` `Jupyter Notebook` `Google Colab` `VS Code`
+
+---
+
+## 🌟 Featured Projects
+
+### 🗣️ SunoSign — Sign Language Communication System
+
+An AI-based accessibility platform designed to improve communication between
+sign-language users and others through real-time gesture recognition.
+
+**Highlights**
+- Real-time sign language gesture recognition
+- Converts recognized gestures into readable text
+- Focused on accessibility and inclusive communication
+- Designed as an AI-powered communication solution
+
+**Tech:** React, JavaScript, Node.js, MediaPipe, Web Speech API
+
+🔗 [View Repository](https://github.com/snehalXcode/SunoSign)
+
+---
+
+### 📈 ET Saathi — AI-Powered Financial Decision Platform
+
+An AI-driven financial intelligence platform that transforms financial news
+and user queries into personalized, explainable, and risk-aware insights.
+
+**Highlights**
+- Financial news and event analysis
+- Personalized investment insights
+- Risk and confidence assessment
+- What-if scenario analysis
+- Action-oriented financial recommendations
+
+**Tech:** React, Tailwind CSS, Python, LLM/AI APIs, Database Technologies
+
+🔗 [View Repository](https://github.com/snehalXcode/ET-Saathi-Main)
+
+---
+
+### 🛡️ Intrusion Detection System
+
+A prototype security system focused on monitoring suspicious activity and
+potential cyber threats.
+
+**Highlights**
+- Anomaly detection
+- Intelligent threat monitoring
+- Privacy-focused local processing
+- Real-time monitoring architecture
+- Modular approach to security and access control
+
+**Tech:** Python, Machine Learning, Data Analysis
+
+---
+
+### 🐾 Animal Rescue & Adoption Management Platform
+
+A platform designed to help NGOs manage rescued animals and streamline the
+adoption process.
+
+**Highlights**
+- Rescued animal record management
+- Medical history tracking
+- Categorized animal profiles
+- Image uploads
+- Adoption status management
+
+---
+
+### 👥 Smart Group Formation & Collaboration System
+
+A web-based platform for automated student group formation and collaboration.
+
+**Highlights**
+- Automated student group formation
+- Leader-based group creation
+- Student availability tracking
+- Basic collaboration features
+
+**Tech:** HTML, CSS, JavaScript, Python, Flask
+
+---
+
+## 🏆 Achievements
+
+### 🥈 Runner-Up — Spidercraft Coding Hackathon
+Secured **2nd place** in a coding hackathon organized by the GDG chapter at
+Ramdeobaba University, demonstrating problem-solving and algorithmic skills.
+
+### 🏅 Hackagon Hackathon Finalist — IIITM Gwalior
+Selected among the **Top 100 teams from 1,600+ participants** and presented
+**SunoSign**, an AI-based sign language communication system.
+
+### 🌐 Project Admin — GirlScript Summer of Code 2025
+Managed open-source repositories, coordinated contributors, reviewed pull
+requests, assisted with debugging, and maintained GitHub workflows and
+project documentation.
+
+### 📢 Campus Ambassador — TechFest IIT Bombay
+Promoted TechFest through campus outreach, social media, and offline
+marketing campaigns, generating **50+ registrations**.
+
+---
+
+## 🎓 Education
+
+**Ramdeobaba University**  
+B.Tech — Computer Science & Engineering (AI & Data Science)  
+**CGPA: 8.2** | 2024 – Present
+
+**St. Paul Jr College**  
+Higher Secondary — HSC | **81%**
+
+**The South Public School**  
+Secondary School — SSC | **89%**
+
+---
+
+## 📚 Currently Exploring
+
+```text
+Data Structures & Algorithms     ███████████████░░░░░
+C++ / Problem Solving            ███████████████░░░░░
+Python & Data Analytics          ██████████████░░░░░░
+Machine Learning                 ████████████░░░░░░░░
+Web Development                  ████████████░░░░░░░░
+Backend & APIs                   ██████████░░░░░░░░░░
+Computer Vision                  ██████████░░░░░░░░░░
+Software Engineering             █████████░░░░░░░░░░░
