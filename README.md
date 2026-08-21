@@ -57,8 +57,7 @@ sign-language users and others through real-time gesture recognition.
 
 **Tech:** React, JavaScript, Node.js, MediaPipe, Web Speech API
 
-🔗 [View Repository](https://github.com/snehalXcode/SunoSign)
-🌐 [View Live](https://suno-sign.vercel.app/)
+🔗 [Repo](https://github.com/snehalXcode/SunoSign) · 🌐 [Live](https://suno-sign.vercel.app/)
 ---
 
 ### 📈 ET Saathi — AI-Powered Financial Decision Platform
@@ -75,8 +74,7 @@ and user queries into personalized, explainable, and risk-aware insights.
 
 **Tech:** React, Tailwind CSS, Python, LLM/AI APIs, Database Technologies
 
-🔗 [View Repository](https://github.com/snehalXcode/ET-Saathi-Main)
-🌐 [View Live](https://et-saathi-main.vercel.app/)
+🔗 [Repo](https://github.com/snehalXcode/ET-Saathi-Main) · 🌐 [Live](https://et-saathi-main.vercel.app/)
 ---
 
 ### 🛡️ Intrusion Detection System
